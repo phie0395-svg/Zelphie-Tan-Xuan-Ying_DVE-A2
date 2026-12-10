@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeoPet Halo – Concept prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.4.0/dist/model-viewer.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="notice">Concept prototype · Independent design study · Not an official Bang &amp; Olufsen product or store</div>
+<header>
+  <nav class="nav">
+    <a class="brand" href="#"><i></i>Concept Studio</a>
+    <ul>
+      <li><a href="#reveal">Halo</a></li>
+      <li><a href="#guide">How it guides</a></li>
+      <li><a href="#product">Shop</a></li>
+      <li><a href="#specs">Specs</a></li>
+    </ul>
+    <div class="basket">Basket <span id="count">0</span></div>
+  </nav>
+</header>
+
+<main>
+  <section class="reveal" id="reveal" aria-label="Product reveal">
+    <div class="pin">
+      <model-viewer id="reveal-mv" alt="BeoPet Halo collar separating into its parts" disable-zoom disable-pan disable-tap interaction-prompt="none"
+        tone-mapping="neutral" shadow-intensity="0" exposure="1.15" field-of-view="30deg"
+        camera-orbit="0deg 64deg 0.5m" camera-target="0m 0.068m 0.008m"
+        min-camera-orbit="auto auto 0.05m" max-camera-orbit="auto auto 3m" interpolation-decay="60"></model-viewer>
+      <div class="rings left" id="ringL"><b></b><b></b><b></b></div>
+      <div class="rings right" id="ringR"><b></b><b></b><b></b></div>
+      <div class="copy">
+        <div class="step" data-in="0" data-out="0.2">
+          <span class="tag">BeoPet Halo · Concept</span>
+          <h1>Guidance, by sound.</h1>
+          <p>A luxury spatial audio collar that guides your dog with gentle, directional sound.</p>
+        </div>
+        <div class="step" data-in="0.24" data-out="0.46">
+          <span class="tag">Left · Right</span>
+          <h2>A cue from the side<br>they should turn to.</h2>
+          <p>A soft sound plays on one side of the collar, and your dog turns toward it. No pulling on the lead.</p>
+        </div>
+        <div class="step" data-in="0.5" data-out="0.72">
+          <span class="tag">Inside</span>
+          <h2>Speakers, light and lining.</h2>
+          <p>Two speakers at the tips, a halo light for the dark, and a woven lining, all under one polished shell.</p>
+        </div>
+        <div class="step" data-in="0.76" data-out="1.01">
+          <span class="tag">After dark</span>
+          <h2>Seen on every walk.</h2>
+          <p>The halo glows at both tips, so your dog is easy to spot once the sun goes down.</p>
+        </div>
+      </div>
+      <div class="dots" id="dots"><span>Intro</span><span>Direction</span><span>Inside</span><span>After dark</span></div>
+    </div>
+  </section>
+
+  <section class="guide" id="guide">
+    <div class="guide-in">
+      <div>
+        <p class="kicker">How it guides</p>
+        <h2>Turn by turn, without a tug.</h2>
+        <p>Set a route in the app and walk as usual. Before each turn, the collar plays a soft cue on the side your dog should go.</p>
+        <ul class="cues">
+          <li><b>L</b><span>A cue on the left side means turn left.</span></li>
+          <li><b>R</b><span>A cue on the right side means turn right.</span></li>
+          <li><b>◎</b><span>A cue on both sides together means stop and wait.</span></li>
+        </ul>
+      </div>
+      <figure class="map">
+        <svg viewBox="0 0 640 420" role="img" aria-label="Map of a walking route with left and right sound cues before each turn">
+          <defs>
+            <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d6cdbd" stroke-width="1"/></pattern>
+            <radialGradient id="glow"><stop offset="0" stop-color="#77ff57" stop-opacity=".55"/><stop offset="1" stop-color="#77ff57" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="640" height="420" rx="22" fill="url(#grid)"/>
+          <g fill="#cfd8bf"><ellipse cx="520" cy="90" rx="80" ry="46"/><ellipse cx="120" cy="330" rx="70" ry="40"/><circle cx="580" cy="330" r="34"/></g>
+          <path id="route" d="M60 360 C 60 260 70 220 170 210 L 330 205 C 400 202 410 170 410 120 L 410 70" fill="none" stroke="#151714" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+          <g>
+            <circle cx="140" cy="226" r="34" fill="url(#glow)"/><circle cx="140" cy="226" r="16" fill="#151714"/><text x="140" y="231" text-anchor="middle" font-family="Sora" font-size="13" fill="#77ff57">R</text>
+            <circle cx="398" cy="190" r="34" fill="url(#glow)"/><circle cx="398" cy="190" r="16" fill="#151714"/><text x="398" y="195" text-anchor="middle" font-family="Sora" font-size="13" fill="#77ff57">L</text>
+            <circle cx="410" cy="70" r="16" fill="#151714"/><circle cx="410" cy="70" r="6" fill="#77ff57"/>
+          </g>
+          <g id="dog">
+            <circle r="13" fill="#151714"/><circle r="17" fill="none" stroke="#77ff57" stroke-width="2.5"/>
+            <animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#route"/></animateMotion>
+          </g>
+          <g font-family="Inter" font-size="13" fill="#3d3f3a">
+            <text x="74" y="384">Start</text><text x="160" y="268">Right cue</text><text x="428" y="200">Left cue</text><text x="428" y="74">Home</text>
+          </g>
+        </svg>
+        <figcaption>Illustration of a sample route.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="shop" id="product">
+    <div class="shop-in">
+      <div class="details">
+        <p class="kicker">BeoPet Halo · Concept</p>
+        <h2>Spatial audio collar</h2>
+        <p class="lede">A luxury spatial audio collar that guides your dog with gentle, directional sound. Soft cues from either side and a glowing halo for night walks, in a polished shell with a woven lining.</p>
+        <p class="label">Finish: <span id="colorName">Silver</span></p>
+        <div class="tiles" id="tiles"></div>
+        <div class="buy">
+          <span class="price">SGD 649</span>
+          <button class="btn btn-dark" id="add">Add to basket</button>
+          <button class="btn btn-line" id="store">Book a fitting</button>
+        </div>
+        <div class="perks"><span>Free delivery</span><span>Up to 5 years warranty</span><span>Sizes for small to large dogs</span></div>
+      </div>
+
+      <div class="stage">
+        <model-viewer id="mv" poster="poster.webp" alt="BeoPet Halo 3D model" camera-controls touch-action="pan-y"
+          tone-mapping="neutral" shadow-intensity="0" exposure="1.1" interaction-prompt="none"
+          camera-orbit="0deg 62deg 100%" ar ar-modes="scene-viewer quick-look">
+          <button class="Hotspot label-left" slot="hotspot-1" data-position="-0.0388m 0.0888m 0.0707m" data-normal="0.039m 0.998m 0.040m" data-visibility-attribute="visible" aria-label="Control buttons: more info">
+            <div class="HotspotAnnotation">Control buttons<small>Buttons at the tip of the collar for power, pairing and volume.</small></div>
+          </button>
+          <button class="Hotspot" slot="hotspot-2" data-position="0.0667m 0.0815m 0.0718m" data-normal="0.738m 0.090m 0.669m" data-visibility-attribute="visible" aria-label="Halo light: more info">
+            <div class="HotspotAnnotation">Halo light<small>Glowing tips keep your dog visible on night walks.</small></div>
+          </button>
+          <button class="Hotspot" slot="hotspot-3" data-position="-0.0014m 0.1047m -0.0614m" data-normal="0.010m 0.707m 0.707m" data-visibility-attribute="visible" aria-label="Neurostimulation unit: more info">
+            <div class="HotspotAnnotation">Neurostimulation unit<small>The neurostimulation unit at the back of the collar.</small></div>
+          </button>
+          <button class="Hotspot" slot="hotspot-4" data-position="-0.0506m 0.0979m -0.0269m" data-normal="0.930m 0.000m 0.368m" data-visibility-attribute="visible" aria-label="Massage nodes: more info">
+            <div class="HotspotAnnotation">Massage nodes<small>Rounded nodes on the inner lining give a gentle massage as your dog moves.</small></div>
+          </button>
+        </model-viewer>
+        <div class="bar" role="toolbar" aria-label="Model controls">
+          <div class="grp"><span>Hotspots</span>
+            <button data-hotspots="show" class="on" aria-pressed="true">Show</button>
+            <button data-hotspots="hide" aria-pressed="false">Hide</button>
+          </div>
+          <div class="grp"><span>View</span>
+            <button data-view="top" aria-pressed="false">Top</button>
+            <button data-view="side" aria-pressed="false">Side</button>
+            <button data-view="front" class="on" aria-pressed="true">Front</button>
+          </div>
+          <div class="grp"><span>Animate</span>
+            <button data-play="updown">Exploded view</button>
+            <button data-play="action 1">Detail</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="specs" id="specs">
+    <div class="specs-in">
+      <h2>Small details,<br><em>made to glow.</em></h2>
+      <div>
+        <dl>
+          <div><dt>Audio</dt><dd>Two directional speakers</dd></div>
+          <div><dt>Light</dt><dd>Halo LEDs at both tips</dd></div>
+          <div><dt>Controls</dt><dd>Control buttons at the tip</dd></div>
+          <div><dt>Neurostimulation</dt><dd>Neurostimulation unit at the back</dd></div>
+          <div><dt>Comfort</dt><dd>Massage nodes on the inner lining</dd></div>
+          <div><dt>Materials</dt><dd>Polished metal shell, woven lining</dd></div>
+          <div><dt>Finishes</dt><dd>Silver, Copper, Graphite</dd></div>
+          <div><dt>Connection</dt><dd>Bluetooth to the companion app</dd></div>
+        </dl>
+        <p class="sample">Sample specifications for this concept.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div><span>© 2026 Concept Studio · Prototype for portfolio and presentation use only</span><span>Not affiliated with or endorsed by Bang &amp; Olufsen.</span></div></footer>
+<div class="toast" id="toast"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
